@@ -140,4 +140,4 @@ The full list of 30 references is in [CASE_STUDY.md](CASE_STUDY.md#references).
 
 ## Author
 
-**Vishnu D A**, MSc Biomedical Engineering (Biomaterials), Newcastle University. Module: MEC8051 Biomedical Additive Manufacturing and Biofabrication.
+**Vishnu D A**, MSc Biomedical Engineering (Biomaterials), Newcastle University.

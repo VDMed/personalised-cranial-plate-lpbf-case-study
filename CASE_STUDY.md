@@ -1,6 +1,6 @@
 # Personalised Cranial Plates: A Case Study
 
-*MEC8051 Biomedical Additive Manufacturing and Biofabrication, MSc Biomedical Engineering. Full case study text with minor corrections (two typing errors, one figure number, one sentence in the abstract, and a redrawn Figure 7.2). A shorter summary is in the [README](README.md).*
+*MSc Biomedical Engineering case study. Full case study text with minor corrections (two typing errors, one figure number, one sentence in the abstract, and a redrawn Figure 7.2). A shorter summary is in the [README](README.md).*
 
 ## Abstract
 
